@@ -1,6 +1,6 @@
 ---
 name: league-republic
-description: Query England Korfball results on League Republic for the National League (EKA Premier) and the London Korfball Association leagues (LKA 1 / London Regional League, LKA 2, LKA 3 and others), for the current and previous seasons — league tables, fixtures, results, line-ups, starters and subs, scorers and player histories. Use for "league table", "results", "who scored", "top scorers", "fixtures", "is the result in yet", a player's record, or comparing seasons for any London or National League korfball team. Also covers the LKA player-eligibility rules (drop-downs, guests, dummy line-ups, walkovers).
+description: Query England Korfball results on League Republic for the National League (EKA Premier) and the London Korfball Association leagues (LKA 1 / London Regional League, LKA 2, LKA 3 and others), for the current and previous seasons — league tables, fixtures, results, line-ups, starters and subs, scorers and player histories. Use for "league table", "results", "who scored", "top scorers", "fixtures", "is the result in yet", a player's record, or comparing seasons for any London or National League korfball team. Also covers the LKA competition rules (eligibility, guests, dummy line-ups, walkovers, tie-breakers, promotion, fixtures, appeals).
 ---
 
 # League Republic (England Korfball)
@@ -92,6 +92,9 @@ There are no player endpoints: build player records from fixture details (the `p
 
 ## LKA rules
 
-For anything about who may play where (drop-downs, guests, dummy line-ups, walkovers, appeals), read
-[`references/lka-rules.md`](references/lka-rules.md) — a summary of the LKA Senior Competition Rules
-(2024/25 edition). Check the current season's rules with the LKA before relying on it for a dispute.
+For rules questions, read [`references/lka-rules.md`](references/lka-rules.md) — a summary of the LKA
+Senior Competition Rules (2024/25 edition) with rule numbers. It covers eligibility (assignment, drop-downs,
+guests, dummy line-ups, match weeks, development teams, new players, transfers and youth players), points,
+walkovers and tie-breakers, promotion, relegation and playoffs, fixtures, postponements and cancellations,
+match admin deadlines, referees, appeals, match format and LKA playing-rule differences, kit and club
+obligations. Check the current season's rules with the LKA before relying on it for a dispute.
